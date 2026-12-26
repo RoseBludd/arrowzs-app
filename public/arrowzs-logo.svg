@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 270" role="img" aria-labelledby="arrowzs-logo-title">
+  <title id="arrowzs-logo-title">Arrowzs</title>
+  <desc>Arrowzs precision training system logo</desc>
+  <circle cx="135" cy="130" r="95" fill="none" stroke="rgba(148,163,184,0.35)" stroke-width="1.25"/>
+  <circle cx="135" cy="130" r="72" fill="none" stroke="rgba(148,163,184,0.45)" stroke-width="1"/>
+  <circle cx="135" cy="130" r="50" fill="none" stroke="rgba(167,139,250,0.35)" stroke-width="1"/>
+  <circle cx="135" cy="130" r="30" fill="none" stroke="rgba(124,58,237,0.5)" stroke-width="1"/>
+  <circle cx="135" cy="130" r="13" fill="#7c3aed" stroke="#a78bfa" stroke-width="1.2"/>
+  <circle cx="135" cy="130" r="4" fill="#c4b5fd"/>
+  <line x1="42" y1="200" x2="215" y2="70" stroke="#22d3ee" stroke-width="3.5" stroke-linecap="round"/>
+  <polygon points="231,58 220,77 210,63" fill="#22d3ee"/>
+  <polyline points="27,184 42,200 27,213" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="262" y1="58" x2="262" y2="202" stroke="rgba(148,163,184,0.25)" stroke-width="1"/>
+  <text x="291" y="148" fill="#eef2ff" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="66" font-weight="700">Arrow<tspan fill="#22d3ee">zs</tspan></text>
+  <rect x="291" y="160" width="36" height="2" rx="1" fill="#7c3aed"/>
+  <text x="291" y="192" fill="#d8e4f4" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="23" font-weight="600" letter-spacing="1.8">PRECISION TRAINING SYSTEM</text>
+</svg>
